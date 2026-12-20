@@ -1,4 +1,4 @@
-SIGAN MI CUENTA PRINCIPAL @SevvyBunCafehttps $${\color{red}Rojo} \space {\color{#00bfff}Celeste} \space {\color{green}Verde}$$
+ $${\color{#B65DC8}SIGAN MI CUENTA PRINCIPAL} \space {\color{#2C2081}@SevvyBunCafe} \
 
 
 
