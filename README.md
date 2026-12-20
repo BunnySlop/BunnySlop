@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://r76.cooltext.com/d.php?renderid=521384813269172&extension=png" alt="Descripción" />
+  <img src="https://files.catbox.moe/9q6wif.webp" alt="Descripción" />
 </p>
 
 
