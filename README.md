@@ -1,5 +1,4 @@
- $${\color{#B65DC8}SIGAN MI CUENTA PRINCIPAL} \space {\color{#2C2081}@SevvyBunCafe} \
-
+ $${\color{#B65DC8}SIGAN MI CUENTA PRINCIPAL}
 
 
 <p align="center">
