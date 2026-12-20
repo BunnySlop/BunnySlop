@@ -1,7 +1,6 @@
-sigan mi cuenta principal @SevvyBunCafe
-sigan mi cuenta principal @SevvyBunCafe
-sigan mi cuenta principal @SevvyBunCafe
-sigan mi cuenta principal @SevvyBunCafe
+<p align="center">
+  <img src="https://r76.cooltext.com/d.php?renderid=521384813269172&extension=png" alt="Descripción" />
+</p>
 
 
 <p align="center">
