@@ -1,9 +1,7 @@
 <p align="center">
-  <img src="https://files.catbox.moe/9q6wif.webp" alt="Descripción" />
+  <img src="https://i.pinimg.com/1200x/14/ce/66/14ce66254c95af26a11c7f49de3bff9f.jpg" alt="Descripción" />
 </p>
-
-
 <p align="center">
-  <img src="https://i.pinimg.com/736x/5a/cb/db/5acbdba77e2627b602f4789185732d6d.jpg" alt="Descripción" />
+  <img src="https://i.pinimg.com/736x/93/fb/34/93fb3453fc9f9194512b42bf9f4e353e.jpg" alt="Descripción" />
 </p>
 
